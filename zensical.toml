@@ -1,0 +1,86 @@
+# Configuration of the Zensical website
+# See https://zensical.org/docs/setup/basics/
+[project]
+site_name = "Intro to R"
+site_url = "https://richelbilderbeek.github.io/intro_r_course/"
+repo_url = "https://github.com/richelbilderbeek/intro_r_course"
+edit_uri = "blob/main/docs/"
+
+nav = [
+  { "Start" = "index.md" },
+  { "Learning outcomes" = "learning_outcomes.md" },
+  { "Prerequisites" = "prerequisites.md" },
+  { "Course dates" = "course_dates.md" },
+  { "Schedule" = "schedule.md" },
+  { "Sessions" = [
+      { "Introduction 1" = "introduction_1/README.md" },
+      { "Plotting" = "plotting/README.md" },
+      { "Basic R" = "basic_r/README.md" },
+      { "Data import" = "data_import/README.md" },
+      { "Summary 1" = "summary_1.md" },
+      { "Create a plot" = "create_plot/README.md" },
+      { "Data transformation" = "data_transformation/README.md" },
+      { "Data tidying" = "data_tidying/README.md" }
+  ]},
+  { "Misc" = [
+      { "Books" = "books/README.md" },
+      { "Evaluation" = "evaluation.md" },
+      { "Evaluations" = "evaluations/README.md" },
+      { "Frequently asked questions" = "faq.md" },
+      { "Lesson plans" = "lesson_plans/README.md" },
+      { "Meeting notes" = "meeting_notes/README.md" },
+      { "Reflections" = "reflections/README.md" }
+  ]},
+  { "Contact us" = "contact_us.md" }
+]
+
+[project.theme]
+language = "en"
+logo = "logo/r_written.svg"
+
+features = [
+  "toc.integrate",
+  "navigation.tabs",
+  "navigation.tabs.sticky",
+  "navigation.sections",
+  "navigation.path",
+  "navigation.footer",
+  "navigation.expand",
+  "search.suggest",
+  "content.code.annotate",
+  "content.code.copy",
+  "content.tabs.link",
+  "content.action.edit",
+  "content.action.view"
+]
+
+[project.theme.font]
+text = "Lato"
+code = "JetBrains Mono"
+
+[project.markdown_extensions.toc]
+toc_depth = 3
+permalink = true
+permalink_title = "Anchor link to this section for reference"
+[project.markdown_extensions.admonition]
+[project.markdown_extensions.tables]
+[project.markdown_extensions.attr_list]
+[project.markdown_extensions.footnotes]
+[project.markdown_extensions.pymdownx.details]
+[project.markdown_extensions.pymdownx.tabbed]
+alternate_style = true
+[project.markdown_extensions.pymdownx.highlight]
+anchor_linenums = true
+[project.markdown_extensions.pymdownx.inlinehilite]
+[project.markdown_extensions.pymdownx.snippets]
+[project.markdown_extensions.pymdownx.arithmatex]
+generic = true
+[project.markdown_extensions.pymdownx.superfences]
+custom_fences = [
+  { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" }
+]
+[project.markdown_extensions.pymdownx.keys]
+[project.markdown_extensions.md_in_html]
+[project.markdown_extensions.pymdownx.emoji]
+emoji_index = "zensical.extensions.emoji.twemoji"
+emoji_generator = "zensical.extensions.emoji.to_svg"
